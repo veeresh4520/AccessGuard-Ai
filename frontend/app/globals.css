@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Anton";
+  src: url("./fonts/anton-latin.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("./fonts/plus-jakarta-sans-latin.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 200 800;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("./fonts/jetbrains-mono-latin.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 100 800;
+}
+
+:root {
+  color-scheme: light;
+  --font-anton: "Anton", Impact, sans-serif;
+  --font-jakarta: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-jetbrains-mono: "JetBrains Mono", ui-monospace, monospace;
+  --ag-bg: #fcfcf6;
+  --ag-card: #ffffff;
+  --ag-surface: #f0f2e9;
+  --ag-hover: #e8eee5;
+  --ag-border: #d5dad3;
+  --ag-accent: #00684a;
+  --ag-highlight: #00ed64;
+  --ag-fg: #001e2b;
+  --ag-muted: #5c6c75;
+  --ag-critical: #b42318;
+  --ag-high: #c2410c;
+  --ag-medium: #a16207;
+  --ag-verified: #00684a;
+}
+
+html,
+body {
+  background-color: var(--ag-bg);
+  color: var(--ag-fg);
+  overflow-x: hidden;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* Highlight problematic lines inside Monaco Editor (light theme) */
+.ag-error-line {
+  background: rgba(180, 35, 24, 0.1) !important;
+  border-left: 3px solid #b42318;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,5 @@
+import Link from "next/link";
+import { ShieldCheck } from "lucide-react";
+export default function LandingPage() {
+  return <main className="min-h-screen bg-background text-foreground"><header className="flex items-center justify-between border-b border-border px-6 py-4"><span className="flex items-center gap-2 font-semibold"><ShieldCheck className="text-accent" />AccessGuard AI</span><div className="flex gap-4 text-sm"><Link href="/login">Log in</Link><Link href="/register">Create account</Link></div></header><section className="mx-auto max-w-5xl space-y-6 px-6 py-20"><p className="text-sm font-semibold text-accent">REPOSITORY INTELLIGENCE</p><h1 className="max-w-3xl font-display text-5xl uppercase sm:text-7xl">Find what breaks before your users do.</h1><p className="max-w-2xl text-muted">Import a repository, inspect its structure, run an audit, and review findings with supporting evidence.</p><Link className="inline-block rounded bg-accent px-5 py-3 text-sm font-semibold text-white" href="/dashboard">Open workspace</Link></section></main>;
+}
